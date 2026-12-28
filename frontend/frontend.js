@@ -2,6 +2,20 @@ const scenes = [...document.querySelectorAll(".hero-scene")];
 const indicators = [...document.querySelectorAll(".scene-indicator span")];
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+const footerDateTime = document.querySelector("#footer-datetime");
+
+if (footerDateTime) {
+	const dateTimeFormat = new Intl.DateTimeFormat("hu-HU", { dateStyle: "long", timeStyle: "short" });
+	const updateFooterDateTime = () => {
+		const now = new Date();
+		footerDateTime.dateTime = now.toISOString();
+		footerDateTime.textContent = dateTimeFormat.format(now);
+	};
+
+	updateFooterDateTime();
+	window.setInterval(updateFooterDateTime, 60_000);
+}
+
 if (scenes.length > 1 && !prefersReducedMotion.matches) {
 	let activeScene = 0;
 
