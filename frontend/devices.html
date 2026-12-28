@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okos-eszközök | Okos-otthon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="frontend.css">
+    <script src="frontend.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="hero-scenes" aria-hidden="true">
+        <div class="hero-scene hero-scene--solar is-active"></div>
+        <div class="hero-scene hero-scene--climate"></div>
+        <div class="hero-scene hero-scene--home"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg smart-navbar sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="frontend.html"><b>Okos-otthon</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Navigáció megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="frontend.html">Főoldal</a>
+                    <a class="nav-link active" aria-current="page" href="devices.html">Okos-eszközök</a>
+                    <a class="nav-link" href="calculator.html">Kalkulátor</a>
+                    <a class="nav-link disabled" aria-disabled="true">Fejlesztés alatt...</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main">
+        <header class="page-intro">
+            <p class="hero-kicker">ÖSSZEKAPCSOLT OTTHON</p>
+            <h1>Az eszközök, amelyek együtt dolgoznak.</h1>
+            <p>Válaszd ki az igényeidhez illő megoldásokat, és hangold össze a kényelmet az energiahatékonysággal.</p>
+        </header>
+
+        <section class="device-grid" aria-label="Okosotthon-eszközök">
+            <article class="device-item">
+                <img class="device-image" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=80" alt="Modern beltéri világítás egy otthonban" width="1200" height="675" loading="lazy" decoding="async">
+                <div class="device-body">
+                    <details class="device-details">
+                        <summary><h2>Okos világítás</h2></summary>
+                        <div class="device-details-content">
+                            <p class="device-type">FÉNY ÉS JELENLÉT</p>
+                            <p class="device-description">Időzítsd a fényeket, állítsd a fényerőt, vagy kapcsold őket mozgásérzékelőhöz.</p>
+                            <p>Az okos izzók és kapcsolók alkalmazásból vagy hangvezérléssel is irányíthatók. Külön fényjeleneteket állíthatsz be munkához, pihenéshez vagy esti rutinhoz.</p>
+                            <ul>
+                                <li>Automatikus kapcsolás napszak vagy jelenlét alapján</li>
+                                <li>Szabályozható fényerő és kompatibilis izzóknál színhőmérséklet</li>
+                                <li>Vezérlés: alkalmazás, hangvezérlés, kapcsoló</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article class="device-item">
+                <img class="device-image" src="https://images.unsplash.com/photo-1787675907927-ae62773f56f6?auto=format&fit=crop&w=1200&q=80" alt="Falra szerelt klímaberendezés egy otthonban" width="1200" height="675" loading="lazy" decoding="async">
+                <div class="device-body">
+                    <details class="device-details">
+                        <summary><h2>Intelligens klíma</h2></summary>
+                        <div class="device-details-content">
+                            <p class="device-type">HŐMÉRSÉKLET</p>
+                            <p class="device-description">Állíts be célhőmérsékletet és napi ütemezést, hogy a klíma csak akkor működjön, amikor szükség van rá.</p>
+                            <p>Az okos termosztát vagy Wi-Fi-s klíma távolról is vezérelhető. Az ütemezéssel előre beállíthatod, mikor hűtsön vagy fűtsön a rendszer.</p>
+                            <ul>
+                                <li>Heti program és hőmérséklet-célértékek</li>
+                                <li>Távoli ki- és bekapcsolás mobilalkalmazásból</li>
+                                <li>Fogyasztás csökkentése üres lakásban automatikus visszaállítással</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article class="device-item">
+                <img class="device-image" src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Napelemek egy napos kültéri helyszínen" width="1200" height="675" loading="lazy" decoding="async">
+                <div class="device-body">
+                    <details class="device-details">
+                        <summary><h2>Napelem és mérés</h2></summary>
+                        <div class="device-details-content">
+                            <p class="device-type">SAJÁT ENERGIA</p>
+                            <p class="device-description">Kövesd a termelést és a fogyasztást, hogy a nagyobb energiaigényű eszközöket jó időben használd.</p>
+                            <p>A napelemek egyenáramot termelnek, amelyet az inverter alakít a háztartás számára használható energiává. Egy energiamérő segít összevetni a termelést az aktuális fogyasztással.</p>
+                            <ul>
+                                <li>Termelési adatok követése inverteren vagy alkalmazásban</li>
+                                <li>Fogyasztás időzítése a napközbeni termeléshez</li>
+                                <li>Vezérlés: inverter, energiamérő, automatizmusok</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energiakalkulátor | Okos-otthon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="frontend.css">
+    <script src="frontend.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="hero-scenes" aria-hidden="true">
+        <div class="hero-scene hero-scene--solar is-active"></div>
+        <div class="hero-scene hero-scene--climate"></div>
+        <div class="hero-scene hero-scene--home"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg smart-navbar sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="frontend.html"><b>Okos-otthon</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Navigáció megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="frontend.html">Főoldal</a>
+                    <a class="nav-link" href="devices.html">Okos-eszközök</a>
+                    <a class="nav-link active" aria-current="page" href="calculator.html">Kalkulátor</a>
+                    <a class="nav-link disabled" aria-disabled="true">Fejlesztés alatt...</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main calculator-page">
+        <header class="page-intro">
+            <p class="hero-kicker">GYORS ENERGIABECSLÉS</p>
+            <h1>Tervezd meg az otthonod energiahasználatát.</h1>
+            <p>Add meg a havi fogyasztást, a napelem méretét és a klíma használatát a becsléshez.</p>
+        </header>
+
+        <div class="calculator-layout">
+            <form class="calculator-fields" id="energy-calculator">
+                <label for="monthly-usage">Havi fogyasztás <span>(kWh)</span></label>
+                <input class="form-control" id="monthly-usage" name="monthly-usage" type="text" inputmode="decimal" value="250" required>
+
+                <label for="solar-capacity">Napelemes rendszer mérete <span>(kWp)</span></label>
+                <input class="form-control" id="solar-capacity" name="solar-capacity" type="text" inputmode="decimal" value="4" required>
+
+                <label for="ac-power">Klíma felvett teljesítménye <span>(kW)</span></label>
+                <input class="form-control" id="ac-power" name="ac-power" type="text" inputmode="decimal" value="0,9" required>
+
+                <label for="ac-hours">Klíma napi használata <span>(óra)</span></label>
+                <input class="form-control" id="ac-hours" name="ac-hours" type="text" inputmode="decimal" value="6" required>
+
+                <button class="btn estimate-button" type="submit">Újraszámolás</button>
+            </form>
+
+            <section class="calculator-results" aria-live="polite" aria-labelledby="results-title">
+                <h2 id="results-title">Becsült éves értékek</h2>
+                <dl>
+                    <div class="result-row">
+                        <dt>Éves fogyasztás</dt>
+                        <dd><output id="annual-usage">3 000</output> kWh</dd>
+                    </div>
+                    <div class="result-row">
+                        <dt>Napelemes termelés</dt>
+                        <dd><output id="solar-production">4 400</output> kWh</dd>
+                    </div>
+                    <div class="result-row">
+                        <dt>Klíma becsült fogyasztása</dt>
+                        <dd><output id="annual-ac">648</output> kWh</dd>
+                    </div>
+                    <div class="result-row result-row--highlight">
+                        <dt>Termelés az éves fogyasztáshoz képest</dt>
+                        <dd><output id="solar-ratio">147</output>%</dd>
+                    </div>
+                </dl>
+                <p class="calculator-note">Tájékoztató becslés: 1 kWp rendszerrel évi 1 100 kWh termeléssel és évi 120 klímahasználati nappal számol.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

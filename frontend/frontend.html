@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okos-otthon-kalkulátor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="frontend.css">
+    <script src="frontend.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="hero-scenes" aria-hidden="true">
+        <div class="hero-scene hero-scene--solar is-active"></div>
+        <div class="hero-scene hero-scene--climate"></div>
+        <div class="hero-scene hero-scene--home"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg smart-navbar sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="frontend.html"><b>Okos-otthon</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" aria-current="page" href="frontend.html">Főoldal</a>
+                    <a class="nav-link" href="devices.html">Okos-eszközök</a>
+                    <a class="nav-link" href="calculator.html">Kalkulátor</a>
+                    <a class="nav-link disabled" aria-disabled="true">Fejlesztés alatt...</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero-content">
+        <div class="hero-copy">
+            <p class="hero-kicker">ENERGIA. KÉNYELEM. IRÁNYÍTÁS.</p>
+            <h1>Az otthonod,<br>okosabban működik.</h1>
+            <p class="hero-description">Nézd meg, hogyan dolgozik együtt a napenergia, az intelligens klíma és az otthonautomatizálás.</p>
+        </div>
+        <div class="scene-indicator" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+        </div>
+    </main>
+</body>
+</html>
